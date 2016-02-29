@@ -34,4 +34,4 @@ npm install
 #for development
 gulp
 ```
-For more information on gulp tasks visit the gulp wiki page
+For more information on gulp tasks visit the <a href="https://github.com/modern-mean/modern-mean-core/wiki/Gulp-Tasks">gulp wiki page</a>
